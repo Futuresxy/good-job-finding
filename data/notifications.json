@@ -1,47 +1,6 @@
 {
-  "generatedAt": "2026-11-28T06:44:47.225385+00:00",
-  "events": [
-    {
-      "type": "new-signal",
-      "id": "838ce305b2aa7b04",
-      "company": "乐鑫",
-      "title": "M5Stack",
-      "url": "https://m5stack.com/zh-cn/",
-      "openingTerms": [],
-      "directionTerms": [
-        "STA"
-      ],
-      "adapter": "generic-signal",
-      "status": "待核验",
-      "directionIds": [
-        "verification"
-      ],
-      "batch": "人才计划",
-      "sourceUrl": "https://www.espressif.com/zh-hans/join-us/job-search?field_job_classification_tid%5B0%5D=2575&field_job_classification_tid%5B1%5D=2577&field_job_classification_tid%5B2%5D=2573",
-      "discoveredAt": "2026-11-28T06:46:38.347097+00:00",
-      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
-    },
-    {
-      "type": "new-signal",
-      "id": "7105b2397cecb0e3",
-      "company": "乐鑫",
-      "title": "M5Stack",
-      "url": "https://www.m5stack.com/zh-cn/",
-      "openingTerms": [],
-      "directionTerms": [
-        "STA"
-      ],
-      "adapter": "generic-signal",
-      "status": "待核验",
-      "directionIds": [
-        "verification"
-      ],
-      "batch": "人才计划",
-      "sourceUrl": "https://www.espressif.com/zh-hans/join-us/job-search?field_job_classification_tid%5B0%5D=2575&field_job_classification_tid%5B1%5D=2577&field_job_classification_tid%5B2%5D=2573",
-      "discoveredAt": "2026-11-28T06:46:38.347722+00:00",
-      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
-    }
-  ],
+  "generatedAt": "2026-11-28T19:39:03.189156+00:00",
+  "events": [],
   "delivery": {
     "slack": "not-configured",
     "openclawWechat": "scan-connected-on-openclaw-device"

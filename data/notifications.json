@@ -1,27 +1,6 @@
 {
-  "generatedAt": "2026-12-06T19:58:13.714614+00:00",
-  "events": [
-    {
-      "type": "new-signal",
-      "id": "68fa4e658ec0a7ac",
-      "company": "Arm",
-      "title": "Graduate GPU Hardware Verification Engineer",
-      "url": "https://careers.arm.com/en/job/lund/graduate-gpu-hardware-verification-engineer/33099/104249342384",
-      "openingTerms": [],
-      "directionTerms": [
-        "GPU"
-      ],
-      "adapter": "generic-signal",
-      "status": "待核验",
-      "directionIds": [
-        "architecture"
-      ],
-      "batch": "正式批",
-      "sourceUrl": "https://careers.arm.com/en/graduates",
-      "discoveredAt": "2026-12-06T19:59:07.419258+00:00",
-      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
-    }
-  ],
+  "generatedAt": "2026-12-07T06:46:21.211732+00:00",
+  "events": [],
   "delivery": {
     "slack": "not-configured",
     "openclawWechat": "scan-connected-on-openclaw-device"

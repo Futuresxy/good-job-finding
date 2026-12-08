@@ -1,47 +1,6 @@
 {
-  "generatedAt": "2026-12-08T01:28:20.562337+00:00",
-  "events": [
-    {
-      "type": "new-signal",
-      "id": "bb7bc3c357ed1237",
-      "company": "英伟达",
-      "title": "Vera CPU The CPU for agents.",
-      "url": "https://www.nvidia.com/en-us/data-center/vera-cpu/",
-      "openingTerms": [],
-      "directionTerms": [
-        "CPU"
-      ],
-      "adapter": "generic-signal",
-      "status": "待核验",
-      "directionIds": [
-        "architecture"
-      ],
-      "batch": "正式批",
-      "sourceUrl": "https://www.nvidia.com/en-us/about-nvidia/careers/",
-      "discoveredAt": "2026-12-08T01:28:59.972257+00:00",
-      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
-    },
-    {
-      "type": "new-signal",
-      "id": "0f57d2f0eac0c874",
-      "company": "英伟达",
-      "title": "NVLink and NVLink Switch High-speed interconnect for multi-GPU communication and large AI models",
-      "url": "https://www.nvidia.com/en-us/data-center/nvlink/",
-      "openingTerms": [],
-      "directionTerms": [
-        "GPU"
-      ],
-      "adapter": "generic-signal",
-      "status": "待核验",
-      "directionIds": [
-        "architecture"
-      ],
-      "batch": "正式批",
-      "sourceUrl": "https://www.nvidia.com/en-us/about-nvidia/careers/",
-      "discoveredAt": "2026-12-08T01:28:59.972419+00:00",
-      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
-    }
-  ],
+  "generatedAt": "2026-12-08T23:14:04.635017+00:00",
+  "events": [],
   "delivery": {
     "slack": "not-configured",
     "openclawWechat": "scan-connected-on-openclaw-device"

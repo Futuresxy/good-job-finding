@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-09T10:08:08.936069+00:00",
-  "events": [],
+  "generatedAt": "2026-12-10T02:33:46.018321+00:00",
+  "events": [
+    {
+      "type": "new-signal",
+      "id": "d21555f38677722c",
+      "company": "Arm",
+      "title": "Graduate Engineer – AI/ML-Driven ASIC Test and Operations Automation",
+      "url": "https://careers.arm.com/en/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
+      "openingTerms": [],
+      "directionTerms": [
+        "ASIC"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "architecture",
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://careers.arm.com/en/graduates",
+      "discoveredAt": "2026-12-10T02:34:37.636572+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    }
+  ],
   "delivery": {
     "slack": "not-configured",
     "openclawWechat": "scan-connected-on-openclaw-device"

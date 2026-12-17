@@ -1,6 +1,349 @@
 {
-  "generatedAt": "2026-12-16T20:51:24.219386+00:00",
-  "events": [],
+  "generatedAt": "2026-12-17T04:57:35.256588+00:00",
+  "events": [
+    {
+      "type": "new-signal",
+      "id": "baidu-auto-100669",
+      "adapter": "baidu-campus",
+      "company": "百度",
+      "title": "value\":\"https:\\u002F\\u002Fhome.baidu.com\\u002F\",\"order\":3,\"isNewPage\":true}]},\"detailData\":{\"postInfo\":{\"education\":\"\",\"name\":\"北京-百度移动生态事业群P-STAR产培生计划(J100669)",
+      "jobCode": "J100669",
+      "url": "https://talent.baidu.com/jobs/list?recruitType=GRADUATE",
+      "detailUrl": null,
+      "status": "已开启",
+      "directionIds": [
+        "ai-infra",
+        "architecture",
+        "chip-design",
+        "compiler",
+        "verification"
+      ],
+      "directionTerms": [
+        "推理",
+        "量化",
+        "强化学习",
+        "RL",
+        "后训练",
+        "NPU",
+        "RDMA",
+        "Benchmark",
+        "SoC",
+        "IP",
+        "代码生成",
+        "综合"
+      ],
+      "requirements": [
+        "window.__USE_SSR__=true; window.__INITIAL_DATA__ ={\"layoutData\":{\"headerMenuList\":[{\"name\":\"首页\",\"value\":\"\\u002F\",\"order\":0,\"isNewPage\":false},{\"name\":\"职位\",\"value\":\"\\u002Flist\",\"order\":1,\"isNewPage\":false},{\"name\":\"招聘动态\",\"value\":\"\\u002Ftrend\",\"order\":2,\"isNewPa",
+        "-list\",\"order\":1,\"isNewPage\":false},{\"name\":\"校园招聘\",\"value\":\"\\u002Fcampus\",\"order\":2,\"isNewPage\":false},{\"name\":\"了解百度\",\"\",\"orgName\":\"\",\"postId\":\"79e85217",
+        "-03b2bb2597bd\",\"jobId\":\"40c77af2",
+        "-e8b71a610f1b\",\"postType\":\"产品\",\"publishDate\":\"2026"
+      ],
+      "city": "北京",
+      "postedAt": "2026-07-08",
+      "discoveredAt": "2026-12-17T04:58:13.912381+00:00",
+      "note": "百度2027届官方校园招聘列表中识别到的细分方向匹配岗位。"
+    },
+    {
+      "type": "new-signal",
+      "id": "8151de97ffdeb89f",
+      "company": "乐鑫",
+      "title": "Skip to main content",
+      "url": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=#main-content",
+      "openingTerms": [],
+      "directionTerms": [
+        "IP"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.738693+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "b5ef6bd56625f65e",
+      "company": "乐鑫",
+      "title": "SoCs",
+      "url": "https://www.espressif.com/en/products/socs",
+      "openingTerms": [],
+      "directionTerms": [
+        "SoC"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.742265+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "87f63466cf041227",
+      "company": "乐鑫",
+      "title": "M5Stack",
+      "url": "https://m5stack.com/",
+      "openingTerms": [],
+      "directionTerms": [
+        "STA"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "verification"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.741138+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "688d132370e070ab",
+      "company": "乐鑫",
+      "title": "Equipment",
+      "url": "https://www.espressif.com/en/products/equipment/production-testing-equipment/overview",
+      "openingTerms": [],
+      "directionTerms": [
+        "IP"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.738998+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "b82f247745767c00",
+      "company": "乐鑫",
+      "title": "Get Started",
+      "url": "https://github.com/espressif/esp-insights#getting-started",
+      "openingTerms": [],
+      "directionTerms": [
+        "STA"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "verification"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.739738+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "10723df80f15c569",
+      "company": "乐鑫",
+      "title": "Get Started",
+      "url": "https://rainmaker.espressif.com/docs/intro/",
+      "openingTerms": [],
+      "directionTerms": [
+        "STA"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "verification"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.739882+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "a108a65ed1d9e3c4",
+      "company": "乐鑫",
+      "title": "Peripherals",
+      "url": "https://www.espressif.com/products/hardware/esp-wrover-kit/void(0)",
+      "openingTerms": [],
+      "directionTerms": [
+        "IP"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.740391+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "f82c5d2e5e299fb1",
+      "company": "乐鑫",
+      "title": "On-Site Assistance",
+      "url": "https://www.espressif.com/en/support/services",
+      "openingTerms": [],
+      "directionTerms": [
+        "STA"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "verification"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.740567+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "11571a636ee1de4d",
+      "company": "乐鑫",
+      "title": "SoCs",
+      "url": "https://www.espressif.com/en/support/download/documents/chips",
+      "openingTerms": [],
+      "directionTerms": [
+        "SoC"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.740816+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "a1acd8f5101b7e8e",
+      "company": "乐鑫",
+      "title": "Equipment",
+      "url": "https://www.espressif.com/en/support/download/documents/production-testing-equipment",
+      "openingTerms": [],
+      "directionTerms": [
+        "IP"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.740914+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "8ef29219b2fb11f8",
+      "company": "乐鑫",
+      "title": "Partnership & Resource",
+      "url": "https://www.espressif.com/products/hardware/esp-wrover-kit/void(0)",
+      "openingTerms": [],
+      "directionTerms": [
+        "IP"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.740993+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "2674806a25c1c0f4",
+      "company": "乐鑫",
+      "title": "Sustainability",
+      "url": "https://www.espressif.com/products/hardware/esp-wrover-kit/void(0)",
+      "openingTerms": [],
+      "directionTerms": [
+        "STA"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "verification"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.741426+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "9811db8c3135d2e5",
+      "company": "乐鑫",
+      "title": "Sponsorship Request",
+      "url": "https://www.espressif.com/en/contact-us/sponsorship-request",
+      "openingTerms": [],
+      "directionTerms": [
+        "IP"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.741669+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "171c9b9be8858f70",
+      "company": "乐鑫",
+      "title": "ESP32-P4 Chip Upgrade: Performance and Multimedia...",
+      "url": "https://www.espressif.com/en/news/ESP32_P4_v3.x_Upgrade",
+      "openingTerms": [],
+      "directionTerms": [
+        "IP"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "chip-design"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.742057+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    },
+    {
+      "type": "new-signal",
+      "id": "82cdd1c49407d02b",
+      "company": "乐鑫",
+      "title": "M5Stack",
+      "url": "https://www.m5stack.com",
+      "openingTerms": [],
+      "directionTerms": [
+        "STA"
+      ],
+      "adapter": "generic-signal",
+      "status": "待核验",
+      "directionIds": [
+        "verification"
+      ],
+      "batch": "正式批",
+      "sourceUrl": "https://www.espressif.com/products/hardware/esp-wrover-kit/overview?field_job_classification_tid%5B2%5D=2577&field_job_classification_tid%5B5%5D=2579&field_job_classification_tid%5B6%5D=2571&page=2&title=",
+      "discoveredAt": "2026-12-17T04:59:24.742595+00:00",
+      "note": "通用监测器发现的官方页面线索，仍需核验届别与岗位状态。"
+    }
+  ],
   "delivery": {
     "slack": "not-configured",
     "openclawWechat": "scan-connected-on-openclaw-device"
